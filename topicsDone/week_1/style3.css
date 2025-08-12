@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1400px;
+    width: 100%;        
+    margin: 0 auto; 
+    background-color: rgb(222, 215, 200);
+}
+
+.header{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background-color: aquamarine;
+    padding: 15px 30px;
+}
+
+.ul{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 5px;
+}
+
+.about-section{
+  background-color: #eee;
+  min-height: 90vh; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.about-box {
+  flex: 1;  
+  min-width: 250px;
+  min-height: 250px;
+  background-color: aquamarine;
+  border: 1px solid black;
+  padding: 20px;
+  margin:0 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}

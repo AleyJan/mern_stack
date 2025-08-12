@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week-1 Day 2 of Mern Stack</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <!-- TASK FOR TODAY
+Step 1: Create a file named day2.html
+Use your day1.html file and link a CSS file (style.css).
+
+Step 2: In style.css, add the following:
+Set background color of body
+
+Change font of entire page
+
+Style the <h1>, <h2> with custom color & font-size
+
+Set borders, padding, margin to an image
+
+Style your unordered & ordered lists with:
+
+Custom list style (circle/square)
+
+Font color
+
+Style your form:
+
+Label color
+
+Input field border and padding
+
+Button background and hover effect -->
+
+    <div class="container">
+      <header>
+        <h1>Learning Mern Stack</h1>
+        <h2>Day 1 - HTML Basics</h2>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">About</a>
+        </nav>
+      </header>
+
+      <article class="highlight-article">
+        <h3>My Self</h3>
+        <p>
+          I am Ali Jan a computer science student, just started learning mern
+          stack.
+        </p>
+        <a href="#" title="Linkedin Profile">Linkedin Profile</a>
+        <h4>Profile Picture:</h4>
+        <img
+          id="profilePic"
+          src="profilePic.jpeg"
+          alt="its me Ali Jan"
+          width="100px"
+        />
+
+        <section class="highlight-section">
+          <p>Following are my hobbies:</p>
+          <ul>
+            <li>Playing Football</li>
+            <li>Building new things</li>
+          </ul>
+          <p>My goals with learning mern stack:</p>
+          <ol>
+            <li>Get strong hold of mern stack</li>
+            <li>Land an internship</li>
+            <li>Secure a job</li>
+          </ol>
+        </section>
+      </article>
+
+      <section>
+        <h4>Week-1 schedule</h4>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Topic</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Day 1</th>
+              <td>HTML basics</td>
+            </tr>
+            <tr>
+              <th>Day 2</th>
+              <td>CSS Basics</td>
+            </tr>
+            <tr>
+              <th>Day 3</th>
+              <td>Layout with flexbox</td>
+            </tr>
+            <tr>
+              <th>Day 4</th>
+              <td>Media Queries</td>
+            </tr>
+            <tr>
+              <th>Day 5</th>
+              <td>Build Homepage</td>
+            </tr>
+            <tr>
+              <th>Day 6</th>
+              <td>Add contact form and footer</td>
+            </tr>
+            <tr>
+              <th>Day 7</th>
+              <td>Polish design and deploy</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <h4>Give your feedback</h4>
+      <form>
+        <label for="name"
+          >name:
+          <input id="name" type="text" placeholder="Enter your name" /></label
+        ><br /><br />
+        <label for="msg">message:</label><br />
+        <textarea name="msg" id="msg" placeholder="Any comments"></textarea
+        ><br /><br />
+        <button type="submit">Submit</button>
+      </form>
+      <br />
+      <footer>Thanks for visiting my page!</footer>
+    </div>
+  </body>
+</html>
